@@ -1,0 +1,5 @@
+playwright>=1.44
+beautifulsoup4>=4.12
+pydantic>=2.6
+ollama>=0.3
+python-dotenv>=1.0
